@@ -3,5 +3,5 @@
 
 ***
 
-2. Once installed, the admin can toggle enable / disable the functionality of the plugin.
+2. Once installed, the admin can enable / disable  the plugin.
 <a href="https://ibb.co/0tcd2Jw"><img src="https://i.ibb.co/PQNfjCS/Screenshot-200.png" alt="Screenshot-200" border="0"></a>
