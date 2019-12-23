@@ -1,5 +1,5 @@
 1. Access the admin portal and install the plugin.
-<a href="https://ibb.co/hLMby9J"><img src="https://i.ibb.co/BcPbt35/Screenshot-199.png" alt="Screenshot-199" border="0"></a>
+<img src="https://i.ibb.co/BcPbt35/Screenshot-199.png" alt="Screenshot-199" border="0">
 
 ***
 
